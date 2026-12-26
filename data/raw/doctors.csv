@@ -1,0 +1,16 @@
+doctor_id,doctor_name,department_id,experience_years,consultation_fee
+DOC01,Dr. Amit Shah,D01,3,1200
+DOC02,Dr. Neha Joshi,D02,9,500
+DOC03,Dr. Rahul Desai,D03,16,700
+DOC04,Dr. Priya Rao,D04,27,1000
+DOC05,Dr. Karan Mehta,D05,23,1200
+DOC06,Dr. Sneha Patil,D01,19,1200
+DOC07,Dr. Vikram Kulkarni,D02,12,1000
+DOC08,Dr. Anjali More,D03,21,1200
+DOC09,Dr. Ritesh Singh,D04,15,1200
+DOC10,Dr. Pooja Sharma,D05,16,700
+DOC11,Dr. Nikhil Patil,D01,25,1000
+DOC12,Dr. Kavita Shah,D02,16,800
+DOC13,Dr. Sameer Rao,D03,26,700
+DOC14,Dr. Riya Mehta,D04,28,800
+DOC15,Dr. Arjun Joshi,D05,26,1200
